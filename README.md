@@ -1,6 +1,6 @@
 # WebApt Solutions
 
-A responsive corporate website built with Next.js App Router, strict TypeScript, React, Sass, Tailwind CSS, Framer Motion and Lucide. The original SVG is stored in `public/logos/webapt-logo.svg`. The industry images are original generated illustrations. The showcased interfaces and portfolio entries are explicitly labelled concepts.
+A responsive corporate website built with Next.js App Router, strict TypeScript, React, Sass, Tailwind CSS, Framer Motion and Lucide. The original SVG is stored in `public/logos/webapt-logo.svg`. The industry images are original generated illustrations. The showcased interfaces and portfolio entries are explicitly labelled concepts ok.
 
 ## Local development
 
