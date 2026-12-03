@@ -1,0 +1,26 @@
+.ai-section {
+  background: #fff;
+}
+.ai-split {
+  gap: clamp(30px, 5vw, 80px);
+}
+.workflow-board {
+  background: radial-gradient(ellipse at 25% 0%, #382448, transparent 70%), #211931;
+  color: #fff;
+  border-radius: 16px;
+  padding: clamp(20px, 3.2vw, 39px);
+}
+.workflow-board-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 23px;
+}
+.workflow-board-title h3 {
+  font-size: 1.35rem;
+}
+.workflow-board-title p {
+  color: #d0c2df;
+  font-size: 0.875rem;
+  margin-top: 4px;
+}

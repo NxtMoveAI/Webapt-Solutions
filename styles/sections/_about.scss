@@ -1,0 +1,87 @@
+@use '../foundations/mixins';
+
+.about-split {
+  gap: clamp(35px, 6vw, 90px);
+}
+.about-split .section-heading,
+.ai-split .section-heading {
+  margin-bottom: 18px;
+}
+.about-art {
+  position: relative;
+  isolation: isolate;
+  min-height: 343px;
+  aspect-ratio: 1.29;
+  @include mixins.center-grid;
+  overflow: hidden;
+  border-radius: 17px;
+  background: radial-gradient(ellipse at 65% 75%, #4a2d67, #23203d 69%, #18162d);
+}
+.about-grid {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: radial-gradient(#a991cc 1px, transparent 1px);
+  background-size: 19px 19px;
+  opacity: 0.3;
+  mask-image: radial-gradient(ellipse, black 20%, transparent 83%);
+}
+.orbit {
+  position: absolute;
+  width: 57%;
+  aspect-ratio: 1;
+  transform: rotate(-14deg) scaleY(0.62);
+  border: 1px solid #c5a2f36c;
+  border-radius: 50%;
+}
+.orbit-b {
+  transform: rotate(25deg) scaleY(0.69);
+  width: 72%;
+}
+.orbit-c {
+  transform: rotate(-34deg) scaleY(0.75);
+  width: 85%;
+  border-style: dashed;
+  border-color: #c5a2f34d;
+}
+.about-core,
+.about-node {
+  position: absolute;
+  @include mixins.center-grid;
+  border: 1px solid #c9bce975;
+  box-shadow: 0 12px 30px #140c2b6c;
+}
+.about-core {
+  width: 26%;
+  aspect-ratio: 1;
+  background: #f9f6ff;
+  border-radius: 25%;
+}
+.about-core img {
+  width: 60%;
+  height: 69%;
+  object-fit: contain;
+}
+.about-node {
+  width: 12%;
+  aspect-ratio: 1;
+  background: #4b326c;
+  color: #f2ddff;
+  border-radius: 20%;
+}
+.node-a {
+  left: 19%;
+  top: 27%;
+}
+.node-b {
+  right: 19%;
+  top: 22%;
+}
+.node-c {
+  left: 24%;
+  bottom: 18%;
+}
+.node-d {
+  right: 17%;
+  bottom: 20%;
+}

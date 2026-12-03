@@ -1,0 +1,17 @@
+.industry-photo {
+  position: relative;
+  aspect-ratio: 1.82;
+  background: #eae5ef;
+  overflow: hidden;
+}
+.industry-photo img {
+  object-fit: cover;
+}
+.industry-card .industry-example {
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
+.industry-example strong {
+  color: #653a7d;
+  margin-right: 3px;
+}

@@ -1,0 +1,120 @@
+.enquiry-form {
+  min-width: 0;
+  background: #fff;
+  border: 1px solid #e5dfee;
+  border-radius: 13px;
+  padding: clamp(16px, 3vw, 32px);
+  box-shadow: 0 13px 32px #311d4810;
+}
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+.form-span {
+  grid-column: 1 / -1;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+.field label {
+  font-size: 0.875rem;
+  font-weight: 730;
+}
+.field label span {
+  color: #a02243;
+}
+.field input,
+.field select,
+.field textarea {
+  color: var(--ink);
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid #cfc9dd;
+  border-radius: 7px;
+  padding: 8px 10px;
+  font: inherit;
+  font-size: 1rem;
+  background: #fff;
+}
+.field select {
+  appearance: none;
+  padding-right: 28px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2358406b' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 8px center;
+}
+.field input::placeholder,
+.field textarea::placeholder {
+  color: #666679;
+}
+.field textarea {
+  resize: vertical;
+}
+.field [aria-invalid='true'] {
+  border-color: var(--crimson);
+}
+.field-error {
+  color: #a22143;
+  font-size: 0.875rem;
+  font-weight: 650;
+}
+.consent {
+  display: flex;
+  gap: 9px;
+  align-items: flex-start;
+  margin: 13px 0;
+  color: #4b435a;
+  font-size: 0.88rem;
+}
+.consent input {
+  margin-top: 4px;
+  width: 16px;
+  height: 16px;
+  accent-color: var(--purple);
+  flex: none;
+}
+.consent a {
+  text-decoration: underline;
+}
+.form-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  color: #5a316d;
+  background: #f5ecfb;
+  padding: 9px 11px;
+  margin: 10px 0 13px;
+  border-radius: 6px;
+  font-size: 0.875rem;
+}
+.form-notice svg {
+  flex: none;
+  margin-top: 2px;
+}
+.form-notice.error {
+  color: #8f203f;
+  background: #fbedf2;
+}
+.form-notice.success {
+  color: #21543c;
+  background: #e8f4ed;
+}
+.enquiry-form .button {
+  margin-top: 7px;
+}
+.spam-challenge {
+  max-width: 100%;
+  overflow-x: auto;
+}
+.spinner {
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

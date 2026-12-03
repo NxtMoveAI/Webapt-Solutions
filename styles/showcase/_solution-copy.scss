@@ -1,0 +1,23 @@
+.showcase-copy {
+  align-self: center;
+  padding: clamp(23px, 4vw, 52px);
+}
+.content-tag,
+.card-body > .content-tag {
+  color: #6a3c81;
+  font-size: 0.8075rem;
+  line-height: 1.4;
+  font-weight: 785;
+  letter-spacing: 0.025em;
+  margin-bottom: 8px;
+}
+.showcase-copy h3 {
+  font-size: clamp(1.57rem, 2.8vw, 2.3rem);
+  margin-bottom: 10px;
+}
+.showcase-copy > p:not(.content-tag) {
+  color: var(--text);
+}
+.showcase-copy .checks {
+  font-size: 0.91rem;
+}

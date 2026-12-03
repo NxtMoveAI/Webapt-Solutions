@@ -1,0 +1,44 @@
+.showcase {
+  max-width: 1120px;
+  margin-inline: auto;
+}
+.showcase-tabs,
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.showcase-tabs {
+  justify-content: center;
+  margin-bottom: 23px;
+}
+.showcase-tabs button,
+.filters button {
+  border: 1px solid #dfdbe9;
+  background: #fff;
+  color: #494257;
+  border-radius: 7px;
+  min-height: 43px;
+  padding: 7px 13px;
+  font-size: 0.9rem;
+  font-weight: 675;
+}
+.showcase-tabs button:hover,
+.filters button:hover {
+  border-color: #a78dc7;
+}
+.showcase-tabs button[aria-selected='true'],
+.filters button[aria-pressed='true'] {
+  color: white;
+  background: #382960;
+  border-color: #382960;
+}
+.showcase-panel {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  overflow: hidden;
+  background: white;
+  min-height: 350px;
+}

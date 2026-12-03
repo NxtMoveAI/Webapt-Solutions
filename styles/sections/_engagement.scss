@@ -1,0 +1,18 @@
+.engagement-section {
+  background: #f7f2fa;
+}
+.engagement-grid article {
+  padding: 25px;
+}
+.engagement-grid article:nth-child(2) {
+  border-color: #a58cbf;
+  box-shadow: 0 9px 25px #532a6510;
+}
+.engagement-grid .checks {
+  color: #38334a;
+  font-size: 0.92rem;
+}
+.engagement-grid .button {
+  margin-top: auto;
+  align-self: flex-start;
+}

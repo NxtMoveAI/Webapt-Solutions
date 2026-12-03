@@ -1,0 +1,99 @@
+@use '../foundations/mixins';
+
+.site-footer {
+  color: #e9e3f3;
+  background: #141322;
+  padding-block: 52px 17px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 0.8fr 1fr 0.9fr;
+  gap: 25px;
+  padding-bottom: 32px;
+}
+.site-footer .brand {
+  color: #fff;
+}
+.site-footer .brand img {
+  width: 32px;
+}
+.footer-company > p {
+  max-width: 275px;
+  color: #c8bed9;
+  margin: 13px 0 17px;
+}
+.site-footer h2 {
+  font-size: 1.05rem;
+  color: #fff;
+  margin: 7px 0 14px;
+  letter-spacing: -0.025em;
+}
+.site-footer ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  color: #c8bed9;
+}
+.site-footer li {
+  margin-bottom: 8px;
+}
+.site-footer li > a,
+.footer-contact,
+.footer-bottom a {
+  color: #e0d5ee;
+}
+.site-footer a:hover {
+  color: white;
+  text-decoration: underline;
+}
+.footer-bottom {
+  border-top: 1px solid #ffffff24;
+  padding-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 13px;
+  font-size: 0.875rem;
+  color: #c8bed9;
+}
+.footer-bottom > div {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+.top-link {
+  padding-inline: 8px;
+  height: 38px;
+  @include mixins.center-grid;
+  border: 1px solid #ffffff4d;
+  border-radius: 7px;
+}
+.whatsapp-float {
+  position: fixed;
+  z-index: 29;
+  bottom: 21px;
+  right: 21px;
+  @include mixins.center-grid;
+  width: 50px;
+  aspect-ratio: 1;
+  background: #176648;
+  color: #fff;
+  border-radius: 50%;
+  box-shadow: 0 6px 20px #143b3449;
+}
+.whatsapp-float span {
+  display: none;
+  position: absolute;
+  right: 60px;
+  white-space: nowrap;
+  background: #182a23;
+  color: #fff;
+  border-radius: 7px;
+  padding: 8px 11px;
+  font-size: 0.875rem;
+}
+.whatsapp-float:hover span,
+.whatsapp-float:focus-visible span {
+  display: block;
+}

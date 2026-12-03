@@ -1,0 +1,142 @@
+@use '../foundations/mixins';
+
+.web-mock {
+  background: #fbfbff;
+  border: 1px solid #aaa2c5;
+  border-radius: 10px;
+  overflow: hidden;
+  color: #292042;
+}
+.web-toolbar {
+  background: #25203b;
+  border-bottom: 0;
+}
+.web-top {
+  display: flex;
+  align-items: center;
+  gap: 6%;
+  padding: 4% 6%;
+  line-height: 1;
+}
+.web-top span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-right: auto;
+  font-size: clamp(8px, 2.6cqi, 14px);
+  font-weight: 780;
+}
+.web-top i {
+  width: 6%;
+  height: 2px;
+  border-radius: 2px;
+  background: #8a7aa9;
+}
+.web-body {
+  display: grid;
+  grid-template-columns: 1fr 0.78fr;
+  gap: 6%;
+  align-items: center;
+  background: #eee8fa;
+  padding: 8% 6%;
+}
+.web-body small {
+  font-size: clamp(5px, 1.56cqi, 10px);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #63428e;
+}
+.web-body b {
+  display: block;
+  font-family: var(--heading);
+  font-size: clamp(11px, 5.35cqi, 34px);
+  line-height: 1.08;
+  font-weight: 800;
+  letter-spacing: -0.055em;
+}
+.web-body div > span {
+  background: #453160;
+  color: white;
+  display: inline-block;
+  border-radius: 4px;
+  padding: 5px 6px;
+  margin-top: 8%;
+  font-size: clamp(5px, 1.65cqi, 10px);
+}
+.web-shape {
+  @include mixins.center-grid;
+  aspect-ratio: 1.1;
+  color: #6c4a89;
+  border-radius: 37% 57% 47% 36%;
+  background: radial-gradient(ellipse at 35% 22%, #e8d2fd, #c8b3ed);
+}
+.web-tiles {
+  display: flex;
+  gap: 4%;
+  padding: 6%;
+}
+.web-tiles > span {
+  width: 33%;
+  height: 21px;
+  border-radius: 4px;
+  background: #ece7f4;
+}
+.web-mock.commerce .web-body {
+  background: #f5e9ed;
+}
+.web-mock.commerce .web-shape {
+  background: radial-gradient(ellipse at 40% 15%, #f8d3db, #e9abc2);
+}
+.mock-workspace {
+  display: grid;
+  gap: 7px;
+}
+.mock-workspace > div {
+  background: #30284b;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 5px;
+  padding: 7px;
+  font-size: clamp(7px, 2.6cqi, 14px);
+}
+.mock-workspace > div span {
+  margin-left: auto;
+  color: #dcc8ff;
+}
+.preview-flow {
+  display: grid;
+  gap: 17px;
+  background: #fcfaff;
+  color: var(--ink);
+  border-radius: 9px;
+  padding: 6%;
+}
+.preview-flow > span,
+.preview-flow > small {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 760;
+  font-size: clamp(10px, 3.9cqi, 20px);
+}
+.preview-flow > small {
+  color: #613f7a;
+  font-size: clamp(7px, 2.45cqi, 12px);
+}
+.preview-flow .workflow {
+  gap: 5px;
+}
+.preview-flow .workflow li {
+  padding: 4px;
+  gap: 4px;
+  font-size: clamp(6px, 2.25cqi, 11px);
+}
+.preview-flow .workflow li > span {
+  width: 23px;
+  height: 23px;
+}
+.preview-flow .workflow li > span svg {
+  width: 13px;
+  height: 13px;
+}

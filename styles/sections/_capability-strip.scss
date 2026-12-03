@@ -1,0 +1,29 @@
+.capability-strip {
+  background: #fff;
+  border-block: 1px solid #ece8f4;
+}
+.capability-strip ul {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.capability-strip li {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  min-height: 78px;
+  padding: 9px;
+  font-size: 0.9rem;
+  font-weight: 680;
+  color: #39354e;
+}
+.capability-strip li + li {
+  border-left: 1px solid #ece8f4;
+}
+.capability-strip svg {
+  color: #72469a;
+  flex: none;
+}

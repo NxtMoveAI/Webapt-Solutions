@@ -1,0 +1,27 @@
+.main-cta {
+  background: white;
+}
+.cta-panel {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 23px;
+  padding: clamp(25px, 5.7vw, 72px);
+  color: white;
+  background: var(--brand-gradient);
+  border-radius: 16px;
+}
+.main-cta h2 {
+  max-width: 690px;
+}
+.main-cta p {
+  max-width: 640px;
+  margin-top: 13px;
+  color: #fff5fc;
+}
+.cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  flex: none;
+}

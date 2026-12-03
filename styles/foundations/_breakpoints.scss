@@ -1,0 +1,10 @@
+$compact-desktop: 1150px;
+$tablet: 990px;
+$small-tablet: 760px;
+$phone: 520px;
+
+@mixin down($width) {
+  @media (max-width: $width) {
+    @content;
+  }
+}

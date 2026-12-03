@@ -1,0 +1,33 @@
+@use '../foundations/mixins';
+
+.solution-preview {
+  isolation: isolate;
+  min-width: 0;
+  min-height: 180px;
+  container-type: inline-size;
+  @include mixins.center-grid;
+  position: relative;
+  overflow: hidden;
+  padding: 9%;
+  background: radial-gradient(ellipse at 80% 20%, #594277, #2a2147 61%, #221b39);
+}
+.solution-preview::before {
+  position: absolute;
+  z-index: -1;
+  content: '';
+  inset: 0;
+  background: radial-gradient(#e1bcf0 1px, transparent 1px);
+  background-size: 18px 18px;
+  opacity: 0.2;
+  mask-image: radial-gradient(ellipse, black, transparent 92%);
+}
+.solution-preview > .dashboard,
+.solution-preview > .web-mock,
+.solution-preview > .preview-flow {
+  width: 100%;
+  max-width: 485px;
+  box-shadow: 0 16px 35px #25163352;
+}
+.solution-preview .dashboard .chart-body > svg {
+  aspect-ratio: 5;
+}

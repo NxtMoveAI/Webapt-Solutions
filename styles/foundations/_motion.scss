@@ -1,0 +1,19 @@
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .about-art,
+    .advantage-grid,
+    .process-timeline {
+      animation: section-reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 19%;
+    }
+    @keyframes section-reveal {
+      from {
+        transform: translateY(14px);
+      }
+      to {
+        transform: translateY(0);
+      }
+    }
+  }
+}

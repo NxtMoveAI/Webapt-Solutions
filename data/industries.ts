@@ -1,0 +1,68 @@
+export const industries = [
+  {
+    slug: 'healthcare',
+    name: 'Healthcare & Hospitals',
+    alt: 'A modern hospital corridor with diagnostic equipment',
+    description: 'Make it easier for patients to find services and connect with care teams.',
+    example: 'A hospital website with a doctor directory and appointment requests.',
+    priorities: ['Clear patient journeys', 'Accessible content', 'Privacy-conscious integrations'],
+  },
+  {
+    slug: 'education',
+    name: 'Education & EdTech',
+    alt: 'A university library with open study desks',
+    description:
+      'Simplify how students and families find programmes and engage with your institution.',
+    example: 'A programme catalogue with an admissions enquiry workflow.',
+    priorities: ['Programme discovery', 'Admissions workflows', 'Student access'],
+  },
+  {
+    slug: 'retail',
+    name: 'Retail & E-commerce',
+    alt: 'Packaged merchandise on a retail counter',
+    description: 'Build smoother shopping experiences and connect the systems behind each order.',
+    example: 'A mobile storefront with stock and payment integrations.',
+    priorities: ['Product discovery', 'Checkout usability', 'Inventory and order sync'],
+  },
+  {
+    slug: 'real-estate',
+    name: 'Real Estate & Construction',
+    alt: 'Contemporary glass and concrete commercial building',
+    description: 'Present properties and projects clearly and capture more useful enquiries.',
+    example: 'A searchable property catalogue with site visit requests.',
+    priorities: ['Searchable listings', 'Project presentation', 'Enquiry routing'],
+  },
+  {
+    slug: 'hospitality',
+    name: 'Hospitality & Travel',
+    alt: 'A boutique hotel foyer with lounge seating',
+    description: 'Help guests understand what you offer and take the next step with confidence.',
+    example: 'A mobile-friendly property site with a booking integration.',
+    priorities: ['Service and room discovery', 'Booking usability', 'Guest communications'],
+  },
+  {
+    slug: 'manufacturing',
+    name: 'Manufacturing',
+    alt: 'Robotics on a modern manufacturing assembly floor',
+    description:
+      'Bring product information, requests and operational updates into clearer workflows.',
+    example: 'A product catalogue connected to a distributor enquiry queue.',
+    priorities: ['Product data', 'Distributor workflows', 'Operational reporting'],
+  },
+  {
+    slug: 'professional-services',
+    name: 'Professional Services',
+    alt: 'A contemporary meeting room',
+    description: 'Showcase expertise and make consultations and client handoffs easier to manage.',
+    example: 'A services site with consultation intake and CRM routing.',
+    priorities: ['Credibility and positioning', 'Structured intake', 'Client communications'],
+  },
+  {
+    slug: 'startups',
+    name: 'Startups & Small Businesses',
+    alt: 'Prototype planning materials on a workbench',
+    description: 'Launch a focused digital presence and add the tools you need as you grow.',
+    example: 'A launch website with a service enquiry form and analytics.',
+    priorities: ['Focused first release', 'Manageable content', 'Room to grow'],
+  },
+]

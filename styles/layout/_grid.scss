@@ -1,0 +1,36 @@
+.container {
+  width: calc(100% - 112px);
+  max-width: 1272px;
+  margin-inline: auto;
+}
+.section {
+  padding-block: 105px;
+}
+.section.soft {
+  background: var(--soft);
+}
+.section.dark {
+  color: #f8f6ff;
+  background: var(--dark);
+}
+.grid {
+  display: grid;
+  gap: 18px;
+}
+.grid.four {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.grid.three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(40px, 7vw, 104px);
+  align-items: center;
+}
+.split > div > p:not(.eyebrow),
+.contact-layout > div > p {
+  color: var(--text);
+  margin-block: 14px;
+}

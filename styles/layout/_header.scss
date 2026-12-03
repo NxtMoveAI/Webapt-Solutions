@@ -1,0 +1,116 @@
+@use '../foundations/mixins';
+
+.site-header {
+  position: sticky;
+  z-index: 30;
+  top: 0;
+  background: #fbfaff;
+  border-bottom: 1px solid #e8e4f190;
+  transition:
+    background-color 0.2s,
+    box-shadow 0.2s;
+}
+.site-header.scrolled {
+  background: white;
+  box-shadow: 0 5px 28px #2620460b;
+}
+.header-inner {
+  height: 76px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+.brand {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  width: max-content;
+  color: var(--ink);
+  font-family: var(--heading);
+  font-weight: 800;
+  font-size: 1.15rem;
+  letter-spacing: -0.045em;
+  white-space: nowrap;
+}
+.brand img {
+  object-fit: contain;
+  flex: none;
+}
+.brand-light {
+  font-weight: 630;
+}
+.desktop-nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(13px, 2.05vw, 30px);
+}
+.nav-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0;
+  color: #4c495f;
+  font-size: 0.875rem;
+  font-weight: 650;
+  white-space: nowrap;
+}
+.nav-item > a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+}
+.nav-item > a:hover,
+.nav-item.active > a {
+  color: #73305d;
+}
+.nav-item.active > a::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 2px;
+  width: 17px;
+  height: 2px;
+  background: var(--brand-gradient);
+  border-radius: 2px;
+}
+.nav-item > button {
+  min-width: 26px;
+  min-height: 44px;
+  @include mixins.center-grid;
+  background: transparent;
+  border: 0;
+  color: inherit;
+}
+.nav-item > button[aria-expanded='true'] svg {
+  transform: rotate(180deg);
+}
+.service-menu {
+  position: absolute;
+  z-index: 1;
+  inset: 100% auto auto -14px;
+  background: white;
+  min-width: 270px;
+  box-shadow: 0 14px 42px #211c3b1c;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 7px;
+}
+.service-menu a {
+  display: flex;
+  align-items: center;
+  min-height: 42px;
+  padding: 6px 10px;
+  white-space: normal;
+  border-radius: 6px;
+}
+.service-menu a:hover {
+  background: #f4effb;
+}
+.header-cta {
+  min-height: 40px;
+  padding: 8px 17px;
+}
+.menu-toggle,
+.mobile-nav {
+  display: none;
+}

@@ -1,0 +1,25 @@
+.checks {
+  display: grid;
+  gap: 9px;
+  padding: 0;
+  margin-block: 20px;
+  list-style: none;
+}
+.checks li {
+  display: flex;
+  gap: 9px;
+  align-items: flex-start;
+  line-height: 1.45;
+}
+.checks li > svg {
+  flex: none;
+  color: #743e86;
+  margin-top: 3px;
+}
+.about-split .checks,
+.ai-split .checks {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  font-size: 0.93rem;
+  font-weight: 660;
+  margin-block: 23px;
+}

@@ -1,0 +1,67 @@
+.service-card,
+.industry-card,
+.project-card,
+.article-card,
+.engagement-grid article {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  overflow: hidden;
+  transition:
+    border-color 0.2s,
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+.service-card:hover,
+.industry-card:hover,
+.project-card:hover,
+.article-card:hover,
+.engagement-grid article:hover {
+  transform: translateY(-4px);
+  border-color: #cdc2e5;
+  box-shadow: 0 12px 24px #33234d11;
+}
+.service-card {
+  padding: 23px 21px 16px;
+}
+.icon-tile {
+  display: inline-grid;
+  place-items: center;
+  width: 43px;
+  height: 43px;
+  border: 1px solid #eadff6;
+  background: #f3edfc;
+  color: #694482;
+  border-radius: 9px;
+  flex: none;
+}
+.service-card h3,
+.card-body h3,
+.engagement-grid h3 {
+  font-size: 1.2rem;
+  text-wrap: initial;
+  margin: 14px 0 8px;
+}
+.service-card p,
+.card-body > p,
+.engagement-grid article > p {
+  color: var(--text);
+  line-height: 1.55;
+}
+.service-card .text-link,
+.card-body .text-link {
+  margin-top: auto;
+  padding-top: 10px;
+}
+.card-body {
+  padding: 17px 19px 14px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.card-body h3 {
+  margin-top: 0;
+}

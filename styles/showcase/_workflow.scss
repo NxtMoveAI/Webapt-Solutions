@@ -1,0 +1,31 @@
+@use '../foundations/mixins';
+
+.workflow {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.workflow li {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #c9b7e65b;
+  background: #d8bdff10;
+  border-radius: 7px;
+  padding: 8px;
+  font-size: 0.86rem;
+  line-height: 1.25;
+}
+.workflow li > span {
+  width: 30px;
+  height: 30px;
+  @include mixins.center-grid;
+  flex: none;
+  background: #f1e5fb;
+  color: #694087;
+  border-radius: 5px;
+}

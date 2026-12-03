@@ -1,0 +1,17 @@
+$crimson: #b4213e;
+$purple: #2f2774;
+
+:root {
+  --crimson: #{$crimson};
+  --purple: #{$purple};
+  --charcoal: #3e4347;
+  --dark: #11121c;
+  --ink: #171529;
+  --text: #4c5368;
+  --muted: #64748b;
+  --soft: #f8f9fc;
+  --line: #e6e4ee;
+  --brand-gradient: linear-gradient(110deg, #{$crimson}, #{$purple});
+  --heading: var(--font-jakarta), Arial, sans-serif;
+  --body: var(--font-inter), Arial, sans-serif;
+}

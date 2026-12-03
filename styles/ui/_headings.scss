@@ -1,0 +1,58 @@
+.section-heading {
+  max-width: 740px;
+  margin-bottom: 33px;
+}
+.section-heading.centered {
+  text-align: center;
+  margin-inline: auto;
+}
+.section-heading h2,
+.main-cta h2 {
+  font-size: clamp(2rem, 3.65vw, 3.55rem);
+}
+.section-heading .section-description {
+  max-width: 640px;
+  margin-top: 16px;
+  color: var(--text);
+}
+.section-heading.centered .section-description {
+  margin-inline: auto;
+}
+.section-heading-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 26px;
+  margin-bottom: 33px;
+}
+.section-heading-row .section-heading {
+  margin: 0;
+}
+.section-heading-row .button {
+  flex: none;
+}
+.eyebrow {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  color: #4f3b80;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  font-weight: 800;
+  letter-spacing: 0.105em;
+  margin-bottom: 15px;
+}
+.eyebrow > span {
+  display: inline-block;
+  width: 19px;
+  height: 2px;
+  border-radius: 3px;
+  background: var(--brand-gradient);
+  flex: none;
+}
+.dark .eyebrow {
+  color: #d2bafe;
+}
+.dark .eyebrow > span {
+  background: #c097fe;
+}

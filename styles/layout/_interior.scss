@@ -1,0 +1,110 @@
+.interior-hero {
+  padding-block: 34px 63px;
+  background: radial-gradient(ellipse at right, #eee7fa, #faf8ff 75%);
+  border-bottom: 1px solid var(--line);
+}
+.breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 26px;
+  font-size: 0.88rem;
+  color: #5d506e;
+}
+.breadcrumbs li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.breadcrumbs a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.interior-hero h1 {
+  font-size: clamp(2.3rem, 5.2vw, 4.7rem);
+  max-width: 950px;
+}
+.interior-hero > .container > p:not(.eyebrow) {
+  max-width: 710px;
+  color: var(--text);
+  margin: 14px 0 0;
+  font-size: clamp(1rem, 1.56vw, 1.18rem);
+}
+.interior-hero .button {
+  margin-top: 21px;
+}
+.detail-layout {
+  align-items: start;
+}
+.detail-layout .section-heading {
+  margin-bottom: 17px;
+}
+.interior-photo {
+  position: relative;
+  min-height: 270px;
+  aspect-ratio: 1.55;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #ede7f4;
+}
+.interior-photo img {
+  object-fit: cover;
+}
+.detail-aside {
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  padding: 22px;
+  background: #faf7fc;
+}
+.detail-aside h2 {
+  font-size: 1.6rem;
+}
+.content-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  list-style: none;
+  margin: 0 0 20px;
+  padding: 0;
+  font-size: 0.91rem;
+}
+.content-list > li {
+  background: #f5eff9;
+  color: #573367;
+  font-weight: 600;
+}
+.prose {
+  max-width: 780px;
+}
+.prose h2 {
+  font-size: 1.7rem;
+  margin: 29px 0 9px;
+}
+.prose h2:first-child {
+  margin-top: 0;
+}
+.prose p {
+  color: var(--text);
+  margin-bottom: 12px;
+}
+.prose .article-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  color: #603881;
+  font-weight: 730;
+  border-bottom: 1px solid var(--line);
+  padding-block: 12px;
+}
+.prose .article-link svg {
+  flex: none;
+}
+.legal-draft {
+  color: #694086;
+  font-weight: 730;
+  margin-bottom: 17px;
+}

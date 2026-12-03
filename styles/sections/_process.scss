@@ -1,0 +1,49 @@
+@use '../foundations/mixins';
+
+.process-timeline {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  padding: 0;
+  margin: 43px 0 0;
+  list-style: none;
+}
+.process-timeline li {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 0 14px;
+  gap: 15px;
+}
+.process-timeline li:not(:last-child)::after {
+  position: absolute;
+  content: '';
+  width: calc(100% - 45px);
+  left: 64px;
+  height: 1px;
+  top: 23px;
+  background: #d9ccea;
+}
+.process-icon {
+  position: relative;
+  z-index: 1;
+  @include mixins.center-grid;
+  width: 47px;
+  height: 47px;
+  border: 1px solid #dfd3ef;
+  color: #6b428d;
+  background: #f4effb;
+  border-radius: 12px;
+  flex: none;
+  transition: transform 0.2s;
+}
+.process-timeline li:hover .process-icon {
+  transform: translateY(-3px);
+}
+.process-timeline h3 {
+  font-size: 1.08rem;
+  margin-bottom: 5px;
+}
+.process-timeline p {
+  color: var(--text);
+  line-height: 1.5;
+}
