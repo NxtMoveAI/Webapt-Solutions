@@ -1,4 +1,4 @@
-import { Instagram, Linkedin, Mail, MapPin, MessageCircle, Phone } from 'lucide-react'
+import { Facebook, Instagram, Linkedin, Mail, MapPin, MessageCircle, Phone } from 'lucide-react'
 import { site } from '@/config/site'
 
 export function ContactLinks() {
@@ -15,7 +15,7 @@ export function ContactLinks() {
       {phone && (
         <li>
           <Phone size={17} aria-hidden />
-          <a href={'tel:' + phone.replace(/[^+\d]/g, '')}>{phone}</a>
+          <a href={'tel:' + phone.replace(/[^+\d]/g, '')}>Call Us at: {phone}</a>
         </li>
       )}
       {location && (
@@ -35,20 +35,20 @@ export function ContactLinks() {
 }
 
 export function SocialLinks() {
-  const { instagram, linkedin } = site.contact
-  if (!instagram && !linkedin) return null
+  const { instagram, facebook, linkedin } = site.contact
+  const profiles = [
+    { label: 'Instagram', href: instagram, icon: Instagram },
+    { label: 'Facebook', href: facebook, icon: Facebook },
+    { label: 'LinkedIn', href: linkedin, icon: Linkedin },
+  ].filter((profile): profile is { label: string; href: string; icon: typeof Instagram } => Boolean(profile.href))
+  if (!profiles.length) return null
   return (
     <div className="social-links">
-      {instagram && (
-        <a aria-label="Instagram" href={instagram}>
-          <Instagram size={18} aria-hidden />
+      {profiles.map(({ label, href, icon: Icon }) => (
+        <a key={label} aria-label={label} href={href}>
+          <Icon size={18} aria-hidden />
         </a>
-      )}
-      {linkedin && (
-        <a aria-label="LinkedIn" href={linkedin}>
-          <Linkedin size={18} aria-hidden />
-        </a>
-      )}
+      ))}
     </div>
   )
 }

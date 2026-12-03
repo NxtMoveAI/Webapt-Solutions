@@ -22,6 +22,9 @@ try {
       NEXT_PUBLIC_SITE_INDEXING: 'false',
       ENQUIRY_WEBHOOK_URL: '',
       ENQUIRY_WEBHOOK_TOKEN: '',
+      RESEND_API_KEY: '',
+      RESEND_FROM_EMAIL: '',
+      ENQUIRY_TO_EMAIL: '',
       TURNSTILE_SECRET_KEY: '',
     },
   })

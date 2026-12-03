@@ -75,6 +75,24 @@ test('the form and API report unavailable delivery and reject invalid input', as
   expect(await unavailable.json()).toEqual({ message: 'Enquiry delivery is currently unavailable.' })
 })
 
+test('contact details, social links and legal entity disclosure render in sections, footer and legal pages', async ({ page }) => {
+  await page.goto('/contact')
+  const contactSection = page.locator('#contact')
+  await expect(contactSection.getByRole('link', { name: 'info@webaptsolutions.com' })).toHaveAttribute('href', 'mailto:info@webaptsolutions.com')
+  await expect(contactSection.getByRole('link', { name: 'Call Us at: +91 7204219193' })).toHaveAttribute('href', 'tel:+917204219193')
+  await expect(contactSection.getByRole('link', { name: 'Instagram' })).toHaveAttribute('href', 'https://www.instagram.com/web_aptsolutions?utm_source=qr&cnvx=anZvNjFicDh6dzli')
+  await expect(contactSection.getByRole('link', { name: 'Facebook' })).toHaveAttribute('href', 'https://www.facebook.com/webaptsolutions/')
+  await expect(contactSection.getByRole('link', { name: 'LinkedIn' })).toHaveAttribute('href', 'https://www.linkedin.com/company/webapt-solutions/')
+
+  const footer = page.locator('footer.site-footer')
+  await expect(footer.getByRole('link', { name: 'info@webaptsolutions.com' })).toHaveAttribute('href', 'mailto:info@webaptsolutions.com')
+  await expect(footer.getByRole('link', { name: 'Call Us at: +91 7204219193' })).toHaveAttribute('href', 'tel:+917204219193')
+  await expect(footer.getByRole('link', { name: 'Instagram' })).toBeVisible()
+  await expect(footer.getByRole('link', { name: 'Facebook' })).toBeVisible()
+  await expect(footer.getByRole('link', { name: 'LinkedIn' })).toBeVisible()
+  await expect(footer).toContainText('WebApt Solutions is a brand under Navlore AI Technologies LLP.')
+})
+
 test('industry, article, concept and legal routes render with appropriate content', async ({ page }) => {
   for (const [path, heading] of [
     ['/industries/healthcare', 'Healthcare & Hospitals'],
@@ -87,9 +105,13 @@ test('industry, article, concept and legal routes render with appropriate conten
     await expect(page.getByRole('heading', { level: 1 })).toHaveText(heading)
   }
   await expect(page.getByText('Draft requiring business-owner approval', { exact: false })).toBeVisible()
+  await expect(page.locator('.prose').getByText('WebApt Solutions is a brand under Navlore AI Technologies LLP.')).toBeVisible()
+  await page.goto('/privacy-policy')
+  await expect(page.getByText('Draft requiring business-owner approval', { exact: false })).toBeVisible()
+  await expect(page.locator('.prose').getByText('WebApt Solutions is a brand under Navlore AI Technologies LLP.')).toBeVisible()
 })
 
-for (const path of ['/', '/contact', '/services/ai-solutions-automation']) {
+for (const path of ['/', '/contact', '/services/ai-solutions-automation', '/privacy-policy', '/terms']) {
   test('axe accessibility scan for ' + path, async ({ page }) => {
     await page.goto(path)
     const results = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze()

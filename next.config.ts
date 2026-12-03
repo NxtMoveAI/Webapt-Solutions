@@ -3,6 +3,7 @@ import type { NextConfig } from 'next'
 const staticExport = process.env.WEBAPT_STATIC_EXPORT === '1'
 
 const config: NextConfig = {
+  distDir: process.env.NEXT_DIST_DIR || '.next',
   poweredByHeader: false,
   output: staticExport ? 'export' : undefined,
   trailingSlash: staticExport,

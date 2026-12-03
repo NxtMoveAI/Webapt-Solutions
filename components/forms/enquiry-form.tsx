@@ -93,8 +93,14 @@ export function EnquiryForm({
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ ...values, turnstile: token }),
       })
-      const data = await response.json()
-      setResult({ kind: response.ok ? 'success' : 'error', text: data.message })
+      const data = (await response.json().catch(() => null)) as { message?: string } | null
+      const fallbackMessage = response.ok
+        ? 'Your enquiry has been sent to WebApt Solutions.'
+        : 'Enquiry delivery could not be confirmed. Please try again later.'
+      setResult({
+        kind: response.ok ? 'success' : 'error',
+        text: data?.message || fallbackMessage,
+      })
       if (response.ok) reset()
     } catch {
       setResult({

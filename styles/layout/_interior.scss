@@ -90,6 +90,11 @@
   color: var(--text);
   margin-bottom: 12px;
 }
+.prose p a {
+  color: #512b80;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 .prose .article-link {
   display: flex;
   justify-content: space-between;

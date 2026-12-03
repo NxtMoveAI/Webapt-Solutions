@@ -29,7 +29,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       <main id="main">{children}</main>
       <SiteFooter />
       <FloatingWhatsApp />
-      <JsonLd value={{ '@context': 'https://schema.org', '@type': 'Organization', name: site.name, description: site.description, url: site.url, logo: site.url ? new URL('/logos/webapt-logo.svg', site.url).href : undefined, email: site.contact.email, telephone: site.contact.phone, sameAs: [site.contact.instagram, site.contact.linkedin].filter(Boolean) }} />
+      <JsonLd value={{ '@context': 'https://schema.org', '@type': 'Organization', name: site.name, legalName: site.legalName, description: site.description, url: site.url, logo: site.url ? new URL('/logos/webapt-logo.svg', site.url).href : undefined, email: site.contact.email, telephone: site.contact.phone, sameAs: [site.contact.instagram, site.contact.facebook, site.contact.linkedin].filter(Boolean) }} />
     </body>
   </html>
 }

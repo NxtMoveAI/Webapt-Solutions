@@ -9,6 +9,7 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "test": "playwright test",
+    "test:delivery": "node scripts/test-delivery.mjs",
     "build:sites": "node scripts/build-sites.mjs"
   },
   "dependencies": {

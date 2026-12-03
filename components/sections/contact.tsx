@@ -21,7 +21,7 @@ export function ContactSection({ showHeading = true }: { showHeading?: boolean }
             accomplish. A project brief helps us understand where to begin.
           </p>
           <ContactLinks />
-          {(site.contact.instagram || site.contact.linkedin) && (
+          {(site.contact.instagram || site.contact.facebook || site.contact.linkedin) && (
             <div className="contact-social">
               <h3>Connect With Us</h3>
               <SocialLinks />

@@ -61,7 +61,10 @@ export function SiteFooter() {
           </div>
         </div>
         <div className="footer-bottom">
-          <p>© {new Date().getUTCFullYear()} WebApt Solutions. All rights reserved.</p>
+          <p>
+            © {new Date().getUTCFullYear()} {site.legalName}. WebApt Solutions is a brand under{' '}
+            {site.legalName}. All rights reserved.
+          </p>
           <div>
             <Link prefetch={false} href="/privacy-policy">
               Privacy Policy
