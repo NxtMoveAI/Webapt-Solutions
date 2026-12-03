@@ -38,7 +38,7 @@ export function AboutSection() {
         <AboutArtwork />
         <div>
           <SectionHeading
-            label="WHO WE ARE"
+            label="WHO WE ARE?"
             title="Your Technology Partner for a Digital-First World"
           />
           <p>
